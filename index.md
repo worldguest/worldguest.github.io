@@ -361,6 +361,8 @@ a:hover {
             <li><em>IEEE Transactions on Network Science and Engineering</em></li>
             <li><em>IEEE Transactions on Cognitive Communications and Networking</em></li>
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
+            <li><em>IEEE Internet of Things Journal</em></li>
+            <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>
             <li><em>Discover Artificial Intelligence</em></li>
@@ -506,6 +508,8 @@ a:hover {
             <li><em>IEEE Transactions on Network Science and Engineering</em></li>
             <li><em>IEEE Transactions on Cognitive Communications and Networking</em></li>
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
+            <li><em>IEEE Internet of Things Journal</em></li>
+            <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>
             <li><em>Discover Artificial Intelligence</em></li>

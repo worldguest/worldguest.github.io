@@ -293,6 +293,7 @@ a:hover {
             <li>Y. Xie, G. Liu, <strong>J. Lan</strong>, and B. Gao, "Abdominal Needle Assisted Robotic Arm Motion Control and Trajectory Planning," <em>J. Computers</em>, vol. 31, no. 2, pp. 298-311, 2020. <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sa89XfwAAAAJ&citation_for_view=sa89XfwAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">[paper]</a></li>
             <li>Y. Xie, J. Xing, G. Liu, <strong>J. Lan</strong>, and Y. Dong, "Real-Time Reconstruction of Unstructured Scenes Based on Binocular Vision Depth," <em>Journal of Internet Technology</em>, vol. 20, no. 5, pp. 1611-1623, 2019. <a href="https://jit.ndhu.edu.tw/article/view/2142" target="_blank" rel="noopener">[paper]</a></li>
             <li>Y. Xie, H. Wang, H. Su, and <strong>J. Lan</strong>, "Noise Reduction Based on Kalman Filter of Low Precision Gyroscope," <em>Journal of Computers</em>, vol. 30, no. 5, pp. 313-327, 2019. <a href="https://www.airitilibrary.com/Article/Detail/19911599-201910-201911070003-201911070003-313-327" target="_blank" rel="noopener">[paper]</a></li>
+            <li>Z. Lei, S. Gao, X. Hou, Y. Ma, <strong>J. Lan</strong>, and L. Chang, "Trusted validation: an effective approach for mitigating traffic hijacking in computing-aware networks," <em>Digital Communications and Networks</em>, 2026. <a href="https://www.sciencedirect.com/science/article/pii/S2352864826001719" target="_blank" rel="noopener">[paper]</a></li>
           </ol>
 
           <h3>Conference Papers</h3>
@@ -362,6 +363,7 @@ a:hover {
             <li><em>IEEE Transactions on Cognitive Communications and Networking</em></li>
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
             <li><em>IEEE Internet of Things Journal</em></li>
+            <li><em>IEEE Open Journal of the Communications Society</em></li>
             <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>
@@ -440,6 +442,7 @@ a:hover {
             <li>Y. Xie, G. Liu, <strong>J. Lan</strong>, and B. Gao, "Abdominal Needle Assisted Robotic Arm Motion Control and Trajectory Planning," <em>J. Computers</em>, vol. 31, no. 2, pp. 298-311, 2020. <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sa89XfwAAAAJ&citation_for_view=sa89XfwAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">[paper]</a></li>
             <li>Y. Xie, J. Xing, G. Liu, <strong>J. Lan</strong>, and Y. Dong, "Real-Time Reconstruction of Unstructured Scenes Based on Binocular Vision Depth," <em>Journal of Internet Technology</em>, vol. 20, no. 5, pp. 1611-1623, 2019. <a href="https://jit.ndhu.edu.tw/article/view/2142" target="_blank" rel="noopener">[paper]</a></li>
             <li>Y. Xie, H. Wang, H. Su, and <strong>J. Lan</strong>, "Noise Reduction Based on Kalman Filter of Low Precision Gyroscope," <em>Journal of Computers</em>, vol. 30, no. 5, pp. 313-327, 2019. <a href="https://www.airitilibrary.com/Article/Detail/19911599-201910-201911070003-201911070003-313-327" target="_blank" rel="noopener">[paper]</a></li>
+            <li>Z. Lei, S. Gao, X. Hou, Y. Ma, <strong>J. Lan</strong>, and L. Chang, "Trusted validation: an effective approach for mitigating traffic hijacking in computing-aware networks," <em>Digital Communications and Networks</em>, 2026. <a href="https://www.sciencedirect.com/science/article/pii/S2352864826001719" target="_blank" rel="noopener">[paper]</a></li>
           </ol>
 
           <h3>会议论文</h3>
@@ -509,6 +512,7 @@ a:hover {
             <li><em>IEEE Transactions on Cognitive Communications and Networking</em></li>
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
             <li><em>IEEE Internet of Things Journal</em></li>
+            <li><em>IEEE Open Journal of the Communications Society</em></li>
             <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>

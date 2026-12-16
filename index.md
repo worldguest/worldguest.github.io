@@ -364,6 +364,7 @@ a:hover {
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
             <li><em>IEEE Internet of Things Journal</em></li>
             <li><em>IEEE Open Journal of the Communications Society</em></li>
+            <li><em>IEEE Network</em></li>
             <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>
@@ -513,6 +514,7 @@ a:hover {
             <li><em>IEEE Transactions on Dependable and Secure Computing</em></li>
             <li><em>IEEE Internet of Things Journal</em></li>
             <li><em>IEEE Open Journal of the Communications Society</em></li>
+            <li><em>IEEE Network</em></li>
             <li><em>Future Generation Computer Systems</em></li>
             <li><em>Scientific Reports</em></li>
             <li><em>Expert Systems</em></li>
